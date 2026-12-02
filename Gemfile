@@ -4,7 +4,7 @@ source "https://rubygems.org", cooldown: 5
 
 ruby file: ".ruby-version"
 
-gem "rails", "8.1.4"
+gem "rails", "8.1.4.1"
 gem "sqlite3"
 gem "puma"
 
